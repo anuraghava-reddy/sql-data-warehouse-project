@@ -25,7 +25,7 @@ BEGIN
 		PRINT 'Loading Bronze Layer';
 		PRINT '===============================';
 
-  	PRINT '-------------------------------';
+    	PRINT '-------------------------------';
 		PRINT ' Loading CRM Tables';
 		PRINT '-------------------------------';
 
